@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Universo Marvel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topo">
+    <h1>Universo Marvel</h1>
+    <p>Heróis, histórias em quadrinhos e grandes sagas no cinema.</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Sobre a Marvel</h2>
+      <p id="texto-destaque">
+        Desde os quadrinhos clássicos dos anos 1960 até os filmes dos Vingadores, a Marvel construiu um universo conectado cheio de heróis icônicos.
+      </p>
+      <button type="button" id="btn-curiosidade">Mostrar curiosidade</button>
+      <p id="curiosidade" class="curiosidade"></p>
+    </section>
+
+    <section class="card">
+      <h2>Personagens em destaque</h2>
+      <div class="grid-personagens">
+        <article class="item">
+          <h3>Homem-Aranha</h3>
+          <p>Peter Parker equilibra a vida comum com a responsabilidade de proteger Nova York.</p>
+        </article>
+        <article class="item">
+          <h3>Homem de Ferro</h3>
+          <p>Tony Stark criou armaduras tecnológicas de ponta para defender o mundo.</p>
+        </article>
+        <article class="item">
+          <h3>Capitão América</h3>
+          <p>Steve Rogers representa coragem, liderança e trabalho em equipe.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Contato</h2>
+      <form id="form-contato" novalidate>
+        <div class="campo">
+          <label for="nome">Nome *</label>
+          <input type="text" id="nome" name="nome" placeholder="Seu nome" />
+        </div>
+
+        <div class="campo">
+          <label for="email">E-mail *</label>
+          <input type="email" id="email" name="email" placeholder="seu@email.com" />
+        </div>
+
+        <div class="campo">
+          <label for="mensagem">Mensagem *</label>
+          <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva sua mensagem..."></textarea>
+        </div>
+
+        <button type="submit">Enviar mensagem</button>
+        <p id="feedback" class="feedback" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Projeto de estudo — Computação em Nuvem</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
